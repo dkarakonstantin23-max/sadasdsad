@@ -18,9 +18,7 @@
             --mid-text: #5a5a56;
             --border: rgba(122,158,126,0.25);
         }
-
         * { box-sizing: border-box; margin: 0; padding: 0; }
-
         body {
             font-family: 'DM Sans', sans-serif;
             background: var(--warm-white);
@@ -29,415 +27,172 @@
             min-height: 100vh;
         }
 
-        /* ===== LANGUAGE SWITCHER ===== */
+        /* LANGUAGE BAR */
         .lang-bar {
-            display: flex;
-            justify-content: flex-end;
-            gap: 8px;
-            padding: 12px 24px;
-            background: var(--cream);
+            display: flex; justify-content: flex-end; gap: 8px;
+            padding: 12px 24px; background: var(--cream);
             border-bottom: 1px solid var(--border);
         }
         .lang-btn {
-            background: none;
-            border: 1px solid var(--sage);
-            color: var(--sage-dark);
-            font-family: 'DM Sans', sans-serif;
-            font-size: 12px;
-            font-weight: 600;
-            padding: 5px 14px;
-            border-radius: 20px;
-            cursor: pointer;
-            letter-spacing: 1px;
-            transition: all 0.3s;
+            background: none; border: 1px solid var(--sage); color: var(--sage-dark);
+            font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 600;
+            padding: 5px 14px; border-radius: 20px; cursor: pointer; letter-spacing: 1px; transition: all 0.3s;
         }
-        .lang-btn.active, .lang-btn:hover {
-            background: var(--sage);
-            color: #fff;
-        }
+        .lang-btn.active, .lang-btn:hover { background: var(--sage); color: #fff; }
 
-        /* ===== PAGE HEADER ===== */
+        /* PAGE HEADER */
         .page-header {
-            text-align: center;
-            padding: 48px 24px 32px;
+            text-align: center; padding: 48px 24px 32px;
             background: linear-gradient(160deg, var(--cream) 0%, var(--beige) 100%);
-            border-bottom: 1px solid var(--border);
-            position: relative;
-            overflow: hidden;
+            border-bottom: 1px solid var(--border); position: relative;
         }
         .page-header::after {
-            content: '';
-            position: absolute;
-            bottom: -1px; left: 50%;
-            transform: translateX(-50%);
-            width: 60px; height: 3px;
-            background: linear-gradient(90deg, var(--sage-light), var(--sage-dark));
-            border-radius: 2px;
+            content: ''; position: absolute; bottom: -1px; left: 50%;
+            transform: translateX(-50%); width: 60px; height: 3px;
+            background: linear-gradient(90deg, var(--sage-light), var(--sage-dark)); border-radius: 2px;
         }
-        .page-header h1 {
-            font-family: 'Satisfy', cursive;
-            font-size: 44px;
-            color: var(--sage-dark);
-            margin-bottom: 8px;
-        }
-        .page-header p {
-            color: var(--mid-text);
-            font-size: 12px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
+        .page-header h1 { font-family: 'Satisfy', cursive; font-size: 44px; color: var(--sage-dark); margin-bottom: 8px; }
+        .page-header p { color: var(--mid-text); font-size: 12px; letter-spacing: 3px; text-transform: uppercase; }
 
-        /* ===== CONTAINER ===== */
-        .container {
-            width: 92%;
-            max-width: 540px;
-            margin: 0 auto;
-            padding: 36px 0 60px;
-        }
+        /* CONTAINER */
+        .container { width: 92%; max-width: 540px; margin: 0 auto; padding: 36px 0 60px; }
 
-        /* ===== CARD ===== */
+        /* CARD */
         .card {
-            background: #fff;
-            border: 1px solid var(--border);
-            border-radius: 22px;
-            padding: 32px 28px;
-            margin-bottom: 20px;
-            position: relative;
-            overflow: hidden;
-            box-shadow: 0 4px 20px rgba(78,112,82,0.06);
+            background: #fff; border: 1px solid var(--border); border-radius: 22px;
+            padding: 32px 28px; margin-bottom: 20px; position: relative;
+            overflow: hidden; box-shadow: 0 4px 20px rgba(78,112,82,0.06);
         }
         .card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 3px;
+            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px;
             background: linear-gradient(90deg, var(--sage-light), var(--sage-dark), var(--sage-light));
         }
-        .card h2 {
-            font-family: 'Satisfy', cursive;
-            font-weight: 400;
-            font-size: 34px;
-            color: var(--sage-dark);
-            margin-bottom: 12px;
-        }
-        .card p {
-            font-size: 14.5px;
-            line-height: 1.72;
-            color: var(--mid-text);
-        }
+        .card h2 { font-family: 'Satisfy', cursive; font-weight: 400; font-size: 34px; color: var(--sage-dark); margin-bottom: 12px; }
+        .card p { font-size: 14.5px; line-height: 1.72; color: var(--mid-text); }
 
-        /* ===== FOR WHO LIST ===== */
-        .for-who-list {
-            list-style: none;
-            margin-top: 18px;
-        }
+        /* FOR WHO LIST */
+        .for-who-list { list-style: none; margin-top: 18px; }
         .for-who-list li {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            padding: 11px 0;
-            border-bottom: 1px solid rgba(122,158,126,0.12);
-            font-size: 14.5px;
-            color: var(--dark-text);
-            transition: all 0.3s;
+            display: flex; align-items: center; gap: 12px; padding: 11px 0;
+            border-bottom: 1px solid rgba(122,158,126,0.12); font-size: 14.5px;
+            color: var(--dark-text); transition: all 0.3s;
         }
         .for-who-list li:last-child { border-bottom: none; }
         .for-who-list li:hover { padding-left: 8px; color: var(--sage-dark); }
-        .for-who-list li::before {
-            content: '✦';
-            color: var(--sage-light);
-            font-size: 10px;
-            flex-shrink: 0;
-        }
+        .for-who-list li::before { content: '✦'; color: var(--sage-light); font-size: 10px; flex-shrink: 0; }
 
-        /* ===== VARIANTS ===== */
+        /* VARIANTS */
         .variants-card {
             background: linear-gradient(135deg, var(--sage-dark) 0%, #3d5e40 100%);
-            border-radius: 22px;
-            padding: 34px 24px;
-            margin-bottom: 20px;
-            text-align: center;
-            box-shadow: 0 8px 28px rgba(78,112,82,0.2);
+            border-radius: 22px; padding: 34px 24px; margin-bottom: 20px;
+            text-align: center; box-shadow: 0 8px 28px rgba(78,112,82,0.2);
         }
-        .variants-card h2 {
-            font-family: 'Satisfy', cursive;
-            font-size: 34px;
-            color: #fff;
-            margin-bottom: 6px;
-        }
-        .variants-card .sub {
-            color: rgba(255,255,255,0.6);
-            font-size: 12px;
-            margin-bottom: 24px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-        .variants-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
-        }
+        .variants-card h2 { font-family: 'Satisfy', cursive; font-size: 34px; color: #fff; margin-bottom: 6px; }
+        .variants-card .sub { color: rgba(255,255,255,0.6); font-size: 12px; margin-bottom: 24px; text-transform: uppercase; letter-spacing: 2px; }
+        .variants-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
         .v-card {
-            background: rgba(255,255,255,0.1);
-            border: 1px solid rgba(255,255,255,0.25);
-            border-radius: 14px;
-            padding: 22px 10px;
-            cursor: pointer;
-            transition: all 0.3s;
+            background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 14px; padding: 22px 10px; cursor: pointer; transition: all 0.3s;
         }
         .v-card:hover, .v-card.active {
-            background: rgba(255,255,255,0.22);
-            border-color: rgba(255,255,255,0.6);
-            transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            background: rgba(255,255,255,0.22); border-color: rgba(255,255,255,0.6);
+            transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.15);
         }
-        .v-card h3 {
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 600;
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #fff;
-        }
-        @media (max-width: 380px) {
-            .variants-grid { grid-template-columns: 1fr; }
-        }
+        .v-card h3 { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #fff; }
+        @media (max-width: 380px) { .variants-grid { grid-template-columns: 1fr; } }
 
-        /* ===== DIVIDER ===== */
-        .divider {
-            text-align: center;
-            margin: 8px 0 16px;
-            color: var(--sage-light);
-            font-size: 12px;
-            letter-spacing: 8px;
-        }
+        /* DIVIDER */
+        .divider { text-align: center; margin: 8px 0 16px; color: var(--sage-light); font-size: 12px; letter-spacing: 8px; }
 
-        /* ===== FORM ===== */
+        /* FORM CARD */
         .form-card {
-            background: #fff;
-            border: 1px solid var(--border);
-            border-radius: 22px;
-            padding: 36px 28px;
-            position: relative;
-            overflow: hidden;
+            background: #fff; border: 1px solid var(--border); border-radius: 22px;
+            padding: 36px 28px; position: relative; overflow: hidden;
             box-shadow: 0 4px 20px rgba(78,112,82,0.06);
         }
         .form-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 3px;
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
             background: linear-gradient(90deg, var(--sage-light), var(--sage-dark), var(--sage-light));
         }
         .form-title {
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 600;
-            font-size: 11px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: var(--sage-dark);
-            text-align: center;
-            margin-bottom: 30px;
+            font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 11px;
+            letter-spacing: 3px; text-transform: uppercase; color: var(--sage-dark);
+            text-align: center; margin-bottom: 30px;
         }
-
         .form-group { margin-bottom: 22px; }
         .form-group label {
-            display: block;
-            font-size: 12px;
-            font-weight: 600;
-            color: var(--sage-dark);
-            margin-bottom: 8px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+            display: block; font-size: 12px; font-weight: 600; color: var(--sage-dark);
+            margin-bottom: 8px; text-transform: uppercase; letter-spacing: 1px;
         }
-        .form-group label em {
-            font-style: normal;
-            color: var(--mid-text);
-            font-weight: 400;
-            text-transform: none;
-            letter-spacing: 0;
+        .form-group label em { font-style: normal; color: var(--mid-text); font-weight: 400; text-transform: none; letter-spacing: 0; }
+        .form-group input, .form-group select {
+            width: 100%; padding: 14px 18px; background: var(--warm-white);
+            border: 1.5px solid rgba(122,158,126,0.3); border-radius: 12px;
+            color: var(--dark-text); font-size: 14.5px; font-family: 'DM Sans', sans-serif; transition: all 0.3s;
         }
-        .form-group input,
-        .form-group select {
-            width: 100%;
-            padding: 14px 18px;
-            background: var(--warm-white);
-            border: 1.5px solid rgba(122,158,126,0.3);
-            border-radius: 12px;
-            color: var(--dark-text);
-            font-size: 14.5px;
-            font-family: 'DM Sans', sans-serif;
-            transition: all 0.3s;
-        }
-        .form-group input:focus,
-        .form-group select:focus {
-            outline: none;
-            border-color: var(--sage);
-            background: #fff;
+        .form-group input:focus, .form-group select:focus {
+            outline: none; border-color: var(--sage); background: #fff;
             box-shadow: 0 0 0 3px rgba(122,158,126,0.1);
         }
         .form-group input::placeholder { color: #aaa; }
         .form-group select {
-            cursor: pointer;
-            appearance: none;
+            cursor: pointer; appearance: none;
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%237a9e7e' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
-            background-repeat: no-repeat;
-            background-position: right 18px center;
-            background-color: var(--warm-white);
+            background-repeat: no-repeat; background-position: right 18px center; background-color: var(--warm-white);
         }
         .form-group select option { background: #fff; color: var(--dark-text); }
-
         .ig-wrap { position: relative; }
-        .ig-wrap .ig-at {
-            position: absolute;
-            left: 16px; top: 50%;
-            transform: translateY(-50%);
-            color: var(--sage-light);
-            font-size: 16px;
-            font-weight: 500;
-            pointer-events: none;
-        }
+        .ig-wrap .ig-at { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--sage-light); font-size: 16px; font-weight: 500; pointer-events: none; }
         .ig-wrap input { padding-left: 32px; }
-
-        .form-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
-        }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
         @media (max-width: 440px) { .form-row { grid-template-columns: 1fr; } }
 
-        /* ===== SUBMIT ===== */
+        /* SUBMIT */
         .submit-btn {
-            width: 100%;
-            padding: 18px;
+            width: 100%; padding: 18px;
             background: linear-gradient(135deg, var(--sage), var(--sage-dark));
-            border: none;
-            border-radius: 50px;
-            color: #fff;
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 600;
-            font-size: 13px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            cursor: pointer;
-            margin-top: 12px;
-            transition: all 0.3s;
+            border: none; border-radius: 50px; color: #fff; font-family: 'DM Sans', sans-serif;
+            font-weight: 600; font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+            cursor: pointer; margin-top: 12px; transition: all 0.3s;
             box-shadow: 0 8px 24px rgba(78,112,82,0.25);
         }
-        .submit-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 14px 32px rgba(78,112,82,0.32);
-        }
+        .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(78,112,82,0.32); }
         .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-
         .spinner {
-            display: inline-block;
-            width: 16px; height: 16px;
-            border: 2px solid rgba(255,255,255,0.4);
-            border-top-color: #fff;
-            border-radius: 50%;
-            animation: spin 0.7s linear infinite;
-            vertical-align: middle;
-            margin-right: 8px;
+            display: inline-block; width: 16px; height: 16px;
+            border: 2px solid rgba(255,255,255,0.4); border-top-color: #fff;
+            border-radius: 50%; animation: spin 0.7s linear infinite; vertical-align: middle; margin-right: 8px;
         }
         @keyframes spin { to { transform: rotate(360deg); } }
-
-        .form-note {
-            text-align: center;
-            margin-top: 18px;
-            font-size: 11px;
-            color: #aaa;
-        }
-        .form-note svg {
-            width: 12px; height: 12px;
-            fill: var(--sage-light);
-            vertical-align: middle;
-            margin-right: 4px;
-        }
-
+        .form-note { text-align: center; margin-top: 18px; font-size: 11px; color: #aaa; }
         .error-msg {
-            display: none;
-            background: rgba(220,80,80,0.08);
-            border: 1px solid rgba(220,80,80,0.25);
-            color: #c0392b;
-            padding: 14px 18px;
-            border-radius: 10px;
-            margin-top: 16px;
-            text-align: center;
-            font-size: 13px;
+            display: none; background: rgba(220,80,80,0.08); border: 1px solid rgba(220,80,80,0.25);
+            color: #c0392b; padding: 14px 18px; border-radius: 10px; margin-top: 16px; text-align: center; font-size: 13px;
         }
         .error-msg.show { display: block; }
 
-        /* ===== SUCCESS ===== */
+        /* SUCCESS */
         .success-wrap {
-            display: none;
-            text-align: center;
-            padding: 50px 30px;
-            background: #fff;
-            border: 1px solid var(--border);
-            border-radius: 22px;
-            animation: fadeUp 0.5s ease;
+            display: none; text-align: center; padding: 50px 30px;
+            background: #fff; border: 1px solid var(--border); border-radius: 22px;
         }
         .success-wrap.show { display: block; }
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
         .success-icon {
             width: 72px; height: 72px;
             background: linear-gradient(135deg, var(--sage-light), var(--sage-dark));
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 24px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;
         }
-        .success-icon svg {
-            width: 36px; height: 36px;
-            fill: #fff;
-        }
-        .success-wrap h3 {
-            font-family: 'Satisfy', cursive;
-            font-size: 40px;
-            color: var(--sage-dark);
-            margin-bottom: 12px;
-        }
-        .success-wrap p {
-            color: var(--mid-text);
-            font-size: 14px;
-            line-height: 1.7;
-        }
+        .success-icon svg { width: 36px; height: 36px; fill: #fff; }
+        .success-wrap h3 { font-family: 'Satisfy', cursive; font-size: 40px; color: var(--sage-dark); margin-bottom: 12px; }
+        .success-wrap p { color: var(--mid-text); font-size: 14px; line-height: 1.7; }
 
-        /* ===== BACK / FOOTER ===== */
-        .back-link {
-            display: block;
-            text-align: center;
-            margin-top: 28px;
-            color: var(--mid-text);
-            text-decoration: none;
-            font-size: 13px;
-            transition: color 0.3s;
-        }
+        /* BACK / FOOTER */
+        .back-link { display: block; text-align: center; margin-top: 28px; color: var(--mid-text); text-decoration: none; font-size: 13px; transition: color 0.3s; }
         .back-link:hover { color: var(--sage-dark); }
-
-        footer {
-            text-align: center;
-            padding: 24px;
-            border-top: 1px solid var(--border);
-            color: var(--mid-text);
-            font-size: 12px;
-        }
+        footer { text-align: center; padding: 24px; border-top: 1px solid var(--border); color: var(--mid-text); font-size: 12px; }
         footer a { color: var(--sage-dark); text-decoration: none; }
 
-        /* ===== ANIMATIONS ===== */
-        .fade-up {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.7s ease, transform 0.7s ease;
-        }
-        .fade-up.visible { opacity: 1; transform: translateY(0); }
-
-        /* ===== LANGUAGE ===== */
+        /* LANGUAGE */
         [data-lang="pl"] { display: none; }
         body.pl [data-lang="uk"] { display: none; }
         body.pl [data-lang="pl"] { display: block; }
@@ -454,21 +209,14 @@
 </div>
 
 <div class="page-header">
-    <h1>
-        <span data-lang="uk">Співпраця</span>
-        <span data-lang="pl">Współpraca</span>
-    </h1>
+    <h1><span data-lang="uk">Співпраця</span><span data-lang="pl">Współpraca</span></h1>
     <p>Ольга Тихоненко</p>
 </div>
 
 <div class="container">
 
-    <!-- ДЛЯ КОГО -->
-    <div class="card fade-up">
-        <h2>
-            <span data-lang="uk">Для кого?</span>
-            <span data-lang="pl">Dla kogo?</span>
-        </h2>
+    <div class="card">
+        <h2><span data-lang="uk">Для кого?</span><span data-lang="pl">Dla kogo?</span></h2>
         <p data-lang="uk">Ця співпраця ідеально підходить для:</p>
         <p data-lang="pl">Ta współpraca jest idealna dla:</p>
         <ul class="for-who-list">
@@ -482,89 +230,59 @@
 
     <div class="divider">✦ ✦ ✦</div>
 
-    <!-- ПАРТНЕРСТВО -->
-    <div class="card fade-up">
-        <h2>
-            <span data-lang="uk">Партнерство</span>
-            <span data-lang="pl">Partnerstwo</span>
-        </h2>
+    <div class="card">
+        <h2><span data-lang="uk">Партнерство</span><span data-lang="pl">Partnerstwo</span></h2>
         <p data-lang="uk">Системне побудування бізнесу, стратегія та підтримка.</p>
         <p data-lang="pl">Systemowe budowanie biznesu, strategia i wsparcie.</p>
     </div>
 
     <div class="divider">✦ ✦ ✦</div>
 
-    <!-- ВАРІАНТИ -->
-    <div class="variants-card fade-up">
-        <h2>
-            <span data-lang="uk">Варіанти</span>
-            <span data-lang="pl">Warianty</span>
-        </h2>
-        <div class="sub">
-            <span data-lang="uk">Обери свій формат:</span>
-            <span data-lang="pl">Wybierz swój format:</span>
-        </div>
+    <div class="variants-card">
+        <h2><span data-lang="uk">Варіанти</span><span data-lang="pl">Warianty</span></h2>
+        <div class="sub"><span data-lang="uk">Обери свій формат:</span><span data-lang="pl">Wybierz swój format:</span></div>
         <div class="variants-grid">
-            <div class="v-card" onclick="selectVariant(this, 'Клієнт / Klient')">
-                <h3>
-                    <span data-lang="uk">Клієнт</span>
-                    <span data-lang="pl">Klient</span>
-                </h3>
+            <div class="v-card" onclick="selectVariant(this, 'Клієнт')">
+                <h3><span data-lang="uk">Клієнт</span><span data-lang="pl">Klient</span></h3>
             </div>
             <div class="v-card active" onclick="selectVariant(this, 'VIP-клієнт')">
-                <h3>VIP-<span data-lang="uk">клієнт</span><span data-lang="pl">klient</span></h3>
+                <h3>VIP</h3>
             </div>
-            <div class="v-card" onclick="selectVariant(this, 'Партнер / Partner')">
-                <h3>
-                    <span data-lang="uk">Партнер</span>
-                    <span data-lang="pl">Partner</span>
-                </h3>
+            <div class="v-card" onclick="selectVariant(this, 'Партнер')">
+                <h3><span data-lang="uk">Партнер</span><span data-lang="pl">Partner</span></h3>
             </div>
         </div>
     </div>
 
     <div class="divider">✦ ✦ ✦</div>
 
-    <!-- FORM -->
-    <div class="form-card fade-up" id="formCard">
+    <div class="form-card" id="formCard">
         <div class="form-title">
             <span data-lang="uk">Заповніть анкету</span>
             <span data-lang="pl">Wypełnij formularz</span>
         </div>
 
-        <form id="partnerForm" action="https://formspree.io/f/xbdaozdv" method="POST">
+        <form id="partnerForm" action="https://formspree.io/f/xlgaedrq" method="POST">
             <input type="hidden" name="_subject" value="Нова анкета — Ольга Тихоненко LR">
             <input type="hidden" name="variant" id="variantInput" value="VIP-клієнт">
 
             <div class="form-group">
-                <label>
-                    <span data-lang="uk">Прізвище та ім'я</span>
-                    <span data-lang="pl">Nazwisko i imię</span>
-                </label>
+                <label><span data-lang="uk">Прізвище та ім'я</span><span data-lang="pl">Nazwisko i imię</span></label>
                 <input type="text" name="fullname" placeholder="..." required>
             </div>
 
             <div class="form-group">
-                <label>
-                    <span data-lang="uk">Номер телефону</span>
-                    <span data-lang="pl">Numer telefonu</span>
-                </label>
+                <label><span data-lang="uk">Номер телефону</span><span data-lang="pl">Numer telefonu</span></label>
                 <input type="tel" name="phone" placeholder="+380 / +48..." required>
             </div>
 
             <div class="form-group">
-                <label>
-                    <span data-lang="uk">Електронна адреса</span>
-                    <span data-lang="pl">Adres e-mail</span>
-                </label>
+                <label><span data-lang="uk">Електронна адреса</span><span data-lang="pl">Adres e-mail</span></label>
                 <input type="email" name="email" placeholder="example@email.com" required>
             </div>
 
             <div class="form-group">
-                <label>
-                    <span data-lang="uk">Місце роботи / Посада</span>
-                    <span data-lang="pl">Miejsce pracy / Stanowisko</span>
-                </label>
+                <label><span data-lang="uk">Місце роботи / Посада</span><span data-lang="pl">Miejsce pracy / Stanowisko</span></label>
                 <input type="text" name="workplace" placeholder="...">
             </div>
 
@@ -579,16 +297,14 @@
             <div class="form-row">
                 <div class="form-group">
                     <label>
-                        <span data-lang="uk">Поточний дохід</span>
-                        <span data-lang="pl">Obecny dochód</span>
+                        <span data-lang="uk">Поточний дохід</span><span data-lang="pl">Obecny dochód</span>
                         <em> (<span data-lang="uk">на місяць</span><span data-lang="pl">miesięcznie</span>)</em>
                     </label>
                     <input type="text" name="current_income" placeholder="грн / PLN">
                 </div>
                 <div class="form-group">
                     <label>
-                        <span data-lang="uk">Бажаний дохід</span>
-                        <span data-lang="pl">Pożądany dochód</span>
+                        <span data-lang="uk">Бажаний дохід</span><span data-lang="pl">Pożądany dochód</span>
                         <em> (<span data-lang="uk">на місяць</span><span data-lang="pl">miesięcznie</span>)</em>
                     </label>
                     <input type="text" name="desired_income" placeholder="грн / PLN">
@@ -601,14 +317,11 @@
                     <span data-lang="pl">Ile godzin dziennie na biznes z LR?</span>
                 </label>
                 <select name="hours" required>
-                    <option value="">
-                        <span data-lang="uk">Оберіть...</span>
-                        <span data-lang="pl">Wybierz...</span>
-                    </option>
-                    <option value="1-2h">1-2 <span data-lang="uk">години</span><span data-lang="pl">godz.</span></option>
-                    <option value="2-4h">2-4 <span data-lang="uk">години</span><span data-lang="pl">godz.</span></option>
-                    <option value="4-6h">4-6 <span data-lang="uk">годин</span><span data-lang="pl">godz.</span></option>
-                    <option value="6h+">6+ <span data-lang="uk">годин</span><span data-lang="pl">godz.</span></option>
+                    <option value="">— <span data-lang="uk">Оберіть</span><span data-lang="pl">Wybierz</span> —</option>
+                    <option value="1-2h">1–2 год.</option>
+                    <option value="2-4h">2–4 год.</option>
+                    <option value="4-6h">4–6 год.</option>
+                    <option value="6h+">6+ год.</option>
                     <option value="full"><span data-lang="uk">Повна зайнятість</span><span data-lang="pl">Pełny etat</span></option>
                 </select>
             </div>
@@ -626,47 +339,40 @@
             </div>
 
             <p class="form-note">
-                <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
-                <span data-lang="uk">Дані захищені та конфіденційні</span>
-                <span data-lang="pl">Dane są chronione i poufne</span>
+                <span data-lang="uk">🔒 Дані захищені та конфіденційні</span>
+                <span data-lang="pl">🔒 Dane są chronione i poufne</span>
             </p>
         </form>
     </div>
 
-    <!-- SUCCESS -->
     <div class="success-wrap" id="successWrap">
         <div class="success-icon">
             <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
         </div>
-        <h3>
-            <span data-lang="uk">Дякую!</span>
-            <span data-lang="pl">Dziękuję!</span>
-        </h3>
+        <h3><span data-lang="uk">Дякую!</span><span data-lang="pl">Dziękuję!</span></h3>
         <p>
             <span data-lang="uk">Анкету успішно надіслано.<br>Я зв'яжуся з вами найближчим часом!</span>
-            <span data-lang="pl">Formularz został pomyślnie wysłany.<br>Skontaktuję się z Tobą wkrótce!</span>
+            <span data-lang="pl">Formularz wysłany pomyślnie.<br>Skontaktuję się z Tobą wkrótce!</span>
         </p>
         <a href="index.html" class="back-link" style="margin-top: 24px;">
-            ← <span data-lang="uk">Повернутися на головну</span>
-            <span data-lang="pl">Powrót do strony głównej</span>
+            ← <span data-lang="uk">Повернутися на головну</span><span data-lang="pl">Powrót do strony głównej</span>
         </a>
     </div>
 
-    <a href="index.html" class="back-link fade-up" id="backLink">
-        ← <span data-lang="uk">Назад на головну</span>
-        <span data-lang="pl">Powrót na stronę główną</span>
+    <a href="index.html" class="back-link" id="backLink">
+        ← <span data-lang="uk">Назад на головну</span><span data-lang="pl">Powrót na stronę główną</span>
     </a>
+
 </div>
 
 <footer>
-    <p>© 2024 <a href="mailto:samsunga512505@gmail.com">Ольга Тихоненко</a>. 
+    <p>© 2024 <a href="mailto:samsunga512505@gmail.com">Ольга Тихоненко</a>.
         <span data-lang="uk">Всі права захищені.</span>
         <span data-lang="pl">Wszelkie prawa zastrzeżone.</span>
     </p>
 </footer>
 
 <script>
-    // LANGUAGE
     function setLang(lang) {
         document.body.classList.toggle('pl', lang === 'pl');
         document.querySelectorAll('.lang-btn').forEach((b, i) => {
@@ -677,16 +383,12 @@
     const saved = localStorage.getItem('lang');
     if (saved === 'pl') setLang('pl');
 
-    // VARIANT SELECT
-    let selectedVariant = 'VIP-клієнт';
     function selectVariant(el, val) {
         document.querySelectorAll('.v-card').forEach(c => c.classList.remove('active'));
         el.classList.add('active');
-        selectedVariant = val;
         document.getElementById('variantInput').value = val;
     }
 
-    // FORM SUBMIT
     const form = document.getElementById('partnerForm');
     const formCard = document.getElementById('formCard');
     const successWrap = document.getElementById('successWrap');
@@ -700,12 +402,9 @@
         submitBtn.disabled = true;
         btnText.innerHTML = '<span class="spinner"></span>';
         errorMsg.classList.remove('show');
-
         try {
             const response = await fetch(form.action, {
-                method: 'POST',
-                body: new FormData(form),
-                headers: { 'Accept': 'application/json' }
+                method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' }
             });
             if (response.ok) {
                 formCard.style.display = 'none';
@@ -716,18 +415,12 @@
         } catch {
             errorMsg.classList.add('show');
             submitBtn.disabled = false;
-            const isUk = !document.body.classList.contains('pl');
-            btnText.innerHTML = isUk
-                ? '<span data-lang="uk">Надіслати анкету</span><span data-lang="pl" style="display:none">Wyślij formularz</span>'
-                : '<span data-lang="uk" style="display:none">Надіслати анкету</span><span data-lang="pl">Wyślij formularz</span>';
+            btnText.innerHTML = '<span data-lang="uk">Надіслати анкету</span><span data-lang="pl" style="display:none">Wyślij formularz</span>';
+            if (document.body.classList.contains('pl')) {
+                btnText.innerHTML = '<span data-lang="uk" style="display:none">Надіслати анкету</span><span data-lang="pl">Wyślij formularz</span>';
+            }
         }
     });
-
-    // FADE IN
-    const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
 </script>
 </body>
 </html>
